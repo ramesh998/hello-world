@@ -1,7 +1,10 @@
 # hello-world
+
 first git repository
 
- Android@1234 
- check now
+Android@1234
+check now
 
- added more line 
+added more line
+
+adding more and more
