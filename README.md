@@ -8,3 +8,5 @@ check now
 added more line
 
 adding more and more
+
+for soft
